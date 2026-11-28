@@ -1,22 +1,22 @@
 {
-  "version": "20261125233436",
-  "generated_at": "2026-11-25T23:34:36+00:00",
+  "version": "20261128070806",
+  "generated_at": "2026-11-28T07:08:06+00:00",
   "data_file": "data.csv",
-  "total": 120167,
+  "total": 120546,
   "source_counts": {
     "fsc": 4515,
-    "nhi": 30203,
+    "nhi": 30197,
     "fda": 8239,
     "ltc": 23124,
     "gov": 7926,
     "moe": 10722,
     "post": 2402,
     "vet": 1893,
-    "hotel": 15548,
-    "attraction": 5842,
-    "restaurant": 4222,
+    "hotel": 15553,
+    "attraction": 5934,
+    "restaurant": 4646,
     "travel": 4134,
-    "cpc": 1966,
+    "cpc": 1963,
     "temple": 12270,
     "church": 1025,
     "medical": 19634,
@@ -31,7 +31,7 @@
     "employment_agency": 5893,
     "employment_center": 10058,
     "publisher": 644,
-    "food_business": 7548,
+    "food_business": 7550,
     "sport": 14968,
     "taipower": 285,
     "blacklist": 0
@@ -46,7 +46,7 @@
     "post": 150,
     "vet": 3,
     "hotel": 143,
-    "attraction": 7,
+    "attraction": 6,
     "restaurant": 4,
     "travel": 44,
     "cpc": 4,
@@ -69,5 +69,19 @@
     "taipower": 4,
     "blacklist": 0
   },
-  "sha256": "66a69a1213bb4521e01560e76086333817a52e1e42ee074ede9cdcc6edd47d85"
+  "fallback_sources": {
+    "trademark": {
+      "fetched_on": "2026-11-26",
+      "reason": "來源目錄缺失：raw/trademark"
+    },
+    "employment_center": {
+      "fetched_on": "2026-11-26",
+      "reason": "來源目錄缺失：raw/employment_center"
+    },
+    "taipower": {
+      "fetched_on": "2026-11-26",
+      "reason": "來源目錄缺失：raw/taipower"
+    }
+  },
+  "sha256": "28822fd3f5942e69e99b61e9bbf1965ea48e743204fbc2b99466859d9c694e5d"
 }
