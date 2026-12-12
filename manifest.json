@@ -1,8 +1,8 @@
 {
-  "version": "20261205034421",
-  "generated_at": "2026-12-05T03:44:21+00:00",
+  "version": "20261212120439",
+  "generated_at": "2026-12-12T12:04:39+00:00",
   "data_file": "data.csv",
-  "total": 120472,
+  "total": 120482,
   "source_counts": {
     "fsc": 4515,
     "nhi": 30185,
@@ -12,11 +12,11 @@
     "moe": 10649,
     "post": 2402,
     "vet": 1893,
-    "hotel": 15548,
-    "attraction": 5936,
-    "restaurant": 4644,
+    "hotel": 15556,
+    "attraction": 5940,
+    "restaurant": 4639,
     "travel": 4134,
-    "cpc": 1962,
+    "cpc": 1961,
     "temple": 12270,
     "church": 1025,
     "medical": 19634,
@@ -26,7 +26,7 @@
     "funeral": 4683,
     "insurance_agent": 295,
     "broker": 802,
-    "twse": 2176,
+    "twse": 2178,
     "trademark": 1918,
     "employment_agency": 5893,
     "employment_center": 10058,
@@ -70,14 +70,18 @@
     "blacklist": 0
   },
   "fallback_sources": {
-    "trademark": {
-      "fetched_on": "2026-11-26",
-      "reason": "來源目錄缺失：raw/trademark"
+    "nhi": {
+      "fetched_on": "2026-12-05",
+      "reason": "來源檔缺失：raw/nhi_medcenter.csv"
     },
-    "taipower": {
-      "fetched_on": "2026-11-26",
-      "reason": "來源目錄缺失：raw/taipower"
+    "vet": {
+      "fetched_on": "2026-12-05",
+      "reason": "來源檔缺失：raw/vet.json"
+    },
+    "food_business": {
+      "fetched_on": "2026-12-05",
+      "reason": "來源目錄缺失：raw/food_business"
     }
   },
-  "sha256": "686296fe6a3c134116826d3530c997bfa855cb564522cf07a7e62d0f55214dc2"
+  "sha256": "b2babbfb30a421669a00d86fe3f566d47cee789f8f01ac4e1d6354b8472ff0d3"
 }
