@@ -1,22 +1,22 @@
 {
-  "version": "20261212120439",
-  "generated_at": "2026-12-12T12:04:39+00:00",
+  "version": "20261219013001",
+  "generated_at": "2026-12-19T01:30:01+00:00",
   "data_file": "data.csv",
-  "total": 120482,
+  "total": 120268,
   "source_counts": {
     "fsc": 4515,
-    "nhi": 30185,
-    "fda": 8239,
+    "nhi": 30179,
+    "fda": 8247,
     "ltc": 23124,
     "gov": 7926,
     "moe": 10649,
     "post": 2402,
     "vet": 1893,
-    "hotel": 15556,
-    "attraction": 5940,
-    "restaurant": 4639,
+    "hotel": 15564,
+    "attraction": 5939,
+    "restaurant": 4640,
     "travel": 4134,
-    "cpc": 1961,
+    "cpc": 1959,
     "temple": 12270,
     "church": 1025,
     "medical": 19634,
@@ -26,8 +26,8 @@
     "funeral": 4683,
     "insurance_agent": 295,
     "broker": 802,
-    "twse": 2178,
-    "trademark": 1918,
+    "twse": 2181,
+    "trademark": 1961,
     "employment_agency": 5893,
     "employment_center": 10058,
     "publisher": 644,
@@ -39,7 +39,7 @@
   "dropped_counts": {
     "fsc": 649,
     "nhi": 44,
-    "fda": 226,
+    "fda": 831,
     "ltc": 1299,
     "gov": 251,
     "moe": 22,
@@ -60,28 +60,20 @@
     "insurance_agent": 2,
     "broker": 14,
     "twse": 200,
-    "trademark": 24,
+    "trademark": 85,
     "employment_agency": 224,
     "employment_center": 26,
     "publisher": 1,
-    "food_business": 1337,
+    "food_business": 1339,
     "sport": 33,
     "taipower": 4,
     "blacklist": 0
   },
   "fallback_sources": {
-    "nhi": {
-      "fetched_on": "2026-12-05",
-      "reason": "來源檔缺失：raw/nhi_medcenter.csv"
-    },
-    "vet": {
-      "fetched_on": "2026-12-05",
-      "reason": "來源檔缺失：raw/vet.json"
-    },
-    "food_business": {
-      "fetched_on": "2026-12-05",
-      "reason": "來源目錄缺失：raw/food_business"
+    "insurance_agent": {
+      "fetched_on": "2026-12-12",
+      "reason": "來源目錄缺失：raw/insurance_life"
     }
   },
-  "sha256": "b2babbfb30a421669a00d86fe3f566d47cee789f8f01ac4e1d6354b8472ff0d3"
+  "sha256": "95899a248950026fe9d1adb84197cf92c55080a16a733577237d96f806cead98"
 }
