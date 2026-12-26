@@ -1,6 +1,6 @@
 {
-  "version": "20261219013001",
-  "generated_at": "2026-12-19T01:30:01+00:00",
+  "version": "20261226022817",
+  "generated_at": "2026-12-26T02:28:17+00:00",
   "data_file": "data.csv",
   "total": 120268,
   "source_counts": {
@@ -12,8 +12,8 @@
     "moe": 10649,
     "post": 2402,
     "vet": 1893,
-    "hotel": 15564,
-    "attraction": 5939,
+    "hotel": 15563,
+    "attraction": 5941,
     "restaurant": 4640,
     "travel": 4134,
     "cpc": 1959,
@@ -28,7 +28,7 @@
     "broker": 802,
     "twse": 2181,
     "trademark": 1961,
-    "employment_agency": 5893,
+    "employment_agency": 6096,
     "employment_center": 10058,
     "publisher": 644,
     "food_business": 7549,
@@ -58,10 +58,10 @@
     "afterschool": 0,
     "funeral": 255,
     "insurance_agent": 2,
-    "broker": 14,
+    "broker": 13,
     "twse": 200,
     "trademark": 85,
-    "employment_agency": 224,
+    "employment_agency": 225,
     "employment_center": 26,
     "publisher": 1,
     "food_business": 1339,
@@ -70,10 +70,18 @@
     "blacklist": 0
   },
   "fallback_sources": {
-    "insurance_agent": {
-      "fetched_on": "2026-12-12",
-      "reason": "來源目錄缺失：raw/insurance_life"
+    "nhi": {
+      "fetched_on": "2026-12-19",
+      "reason": "來源檔缺失：raw/nhi_medcenter.csv"
+    },
+    "vet": {
+      "fetched_on": "2026-12-19",
+      "reason": "來源檔缺失：raw/vet.json"
+    },
+    "food_business": {
+      "fetched_on": "2026-12-19",
+      "reason": "來源目錄缺失：raw/food_business"
     }
   },
-  "sha256": "95899a248950026fe9d1adb84197cf92c55080a16a733577237d96f806cead98"
+  "sha256": "5b3fc980224f9677b2b2cad8f343761f5e37b7695c8288b618f568b194856556"
 }
