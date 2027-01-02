@@ -1,19 +1,19 @@
 {
-  "version": "20261226022817",
-  "generated_at": "2026-12-26T02:28:17+00:00",
+  "version": "20270102025158",
+  "generated_at": "2027-01-02T02:51:58+00:00",
   "data_file": "data.csv",
-  "total": 120268,
+  "total": 120265,
   "source_counts": {
     "fsc": 4515,
-    "nhi": 30179,
+    "nhi": 30126,
     "fda": 8247,
     "ltc": 23124,
     "gov": 7926,
     "moe": 10649,
-    "post": 2402,
+    "post": 2400,
     "vet": 1893,
-    "hotel": 15563,
-    "attraction": 5941,
+    "hotel": 15575,
+    "attraction": 5944,
     "restaurant": 4640,
     "travel": 4134,
     "cpc": 1959,
@@ -24,14 +24,14 @@
     "disability": 266,
     "afterschool": 781,
     "funeral": 4683,
-    "insurance_agent": 295,
-    "broker": 802,
+    "insurance_agent": 294,
+    "broker": 801,
     "twse": 2181,
     "trademark": 1961,
     "employment_agency": 6096,
     "employment_center": 10058,
     "publisher": 644,
-    "food_business": 7549,
+    "food_business": 7551,
     "sport": 14968,
     "taipower": 285,
     "blacklist": 0
@@ -46,7 +46,7 @@
     "post": 150,
     "vet": 3,
     "hotel": 143,
-    "attraction": 6,
+    "attraction": 4,
     "restaurant": 4,
     "travel": 44,
     "cpc": 4,
@@ -64,7 +64,7 @@
     "employment_agency": 225,
     "employment_center": 26,
     "publisher": 1,
-    "food_business": 1339,
+    "food_business": 1340,
     "sport": 33,
     "taipower": 4,
     "blacklist": 0
@@ -74,14 +74,18 @@
       "fetched_on": "2026-12-19",
       "reason": "來源檔缺失：raw/nhi_medcenter.csv"
     },
-    "vet": {
-      "fetched_on": "2026-12-19",
-      "reason": "來源檔缺失：raw/vet.json"
+    "fda": {
+      "fetched_on": "2026-12-26",
+      "reason": "來源檔缺失：raw/fda.csv"
     },
-    "food_business": {
-      "fetched_on": "2026-12-19",
-      "reason": "來源目錄缺失：raw/food_business"
+    "employment_agency": {
+      "fetched_on": "2026-12-26",
+      "reason": "來源目錄缺失：raw/employment_agency"
+    },
+    "employment_center": {
+      "fetched_on": "2026-12-26",
+      "reason": "來源目錄缺失：raw/employment_center"
     }
   },
-  "sha256": "5b3fc980224f9677b2b2cad8f343761f5e37b7695c8288b618f568b194856556"
+  "sha256": "814457c8a699dea3c23abd537f2779dcf5b56192f99cbdbd8cdee7ba75ea43aa"
 }
